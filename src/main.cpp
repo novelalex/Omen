@@ -1,3 +1,5 @@
+#include "types.h"
+
 #include <windows.h>
 
 #define ArrayCount(array) (sizeof(array) / sizeof((array)[0]))
