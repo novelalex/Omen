@@ -22,4 +22,5 @@ endif
 executable(
     'omen',
     'src/main.cpp',
+    'src/platform_windows.cpp',
 )
